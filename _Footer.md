@@ -52,4 +52,6 @@
 
 
 ### 其他
-### [elastic-job官网地址](elasticjob)
+##  [elastic-job官网地址](http://elasticjob.io/)
+
+## [elastic-job的github地址](https://github.com/elasticjob/elastic-job-lite)
