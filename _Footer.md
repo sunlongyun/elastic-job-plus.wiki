@@ -26,6 +26,28 @@
 
 * 业务端使用
 
+> //简单任务类型
+
+> @Component
+> public class MyJob implements SimpleJob {
+> .........
+> }
+
+> //流式任务类型
+> @Component
+> public class MyJob implements DataFlowJob {
+>  ......... 
+> }
+
+> 添加注解EnableEventLog可以开启事件追踪
+> 例如：
+
+> @Component
+> @EnableEventLog
+> public class MyJob implements SimpleJob {
+> .........
+> }
+
 
 ### 其他
 ### [elastic-job官网地址](elasticjob)
