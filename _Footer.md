@@ -1,5 +1,7 @@
  # 项目说明
 业务解耦，任务自动上报，配置修改及时更新至数据库
+***
+
 
 # 使用说明
 
@@ -14,9 +16,16 @@
 * install job-center-web ，然后发布war包
 
 * install job-center-service，然后业务端引入pom 
+  <dependency>
+    <groupId>com.lianshang</groupId>
+    <artifactId>job-center-service</artifactId>
+    <version>0.0.1</version>
+   </dependency>
 
 
- 
+
+* 业务端使用
+
 
 ### 其他
 ### [elastic-job官网地址](elasticjob)
